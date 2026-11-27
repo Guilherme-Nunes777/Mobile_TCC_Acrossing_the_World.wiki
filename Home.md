@@ -8,7 +8,7 @@ A **Friends Dev** é a desenvolvedora fictícia do projeto. A **Horizon Travel**
 
 | Página | Conteúdo |
 |---|---|
-| [Telas e navegação](https://github.com/Guilherme-Nunes777/Mobile_TCC_Acrossing_the_World/wiki/Telas-e-navegacao) | Galeria inicial, Empresa, Jogo, Equipe e Créditos |
+| [Telas e navegação](https://github.com/Guilherme-Nunes777/Mobile_TCC_Acrossing_the_World/wiki/Telas-e-navega%C3%A7%C3%A3o) | Galeria inicial, Empresa, Jogo, Equipe e Créditos |
 | [Destinos](https://github.com/Guilherme-Nunes777/Mobile_TCC_Acrossing_the_World/wiki/Destinos) | Personagens, recompensas e informações exibidas sobre as quatro fases |
 | [Site da empresa](https://github.com/Guilherme-Nunes777/Mobile_TCC_Acrossing_the_World/wiki/Site-da-empresa) | Como o site da Friends Dev é aberto dentro do app |
 | [Arquitetura](https://github.com/Guilherme-Nunes777/Mobile_TCC_Acrossing_the_World/wiki/Arquitetura) | Código Dart, conteúdo em JSON, assets e dependências |
