@@ -8,3 +8,5 @@
 - [Executar e testar](https://github.com/Guilherme-Nunes777/Mobile_TCC_Acrossing_the_World/wiki/Executar-e-testar)
 
 [Wiki do jogo em Unity](https://github.com/GustavoTM2/TCC_Acrossing_the_World/wiki)
+
+- [Bugs e melhorias](https://github.com/Guilherme-Nunes777/Mobile_TCC_Acrossing_the_World/wiki/Bugs-e-Melhorias)

@@ -4,7 +4,7 @@ A **Home** abre com uma galeria de quatro imagens das fases e quatro botões na 
 
 | Página | O que o usuário encontra |
 |---|---|
-| **Empresa** | Apresentação, história, missão, visão e valores da Friends Dev. O botão **Acessar nosso site** abre o site institucional dentro do aplicativo. |
+| **Empresa** | Apresentação, história, missão, visão e valores da Friends Dev. O botão **Acessar nosso site** abre o site institucional em navegador externo, mantendo a página Empresa dentro do aplicativo. |
 | **Jogo** | Japão, Itália, Egito e Brasil. Cada destino tem cenário, personagem, objeto cultural e etapas do percurso descritas na tela. |
 | **Equipe** | Cartões com os integrantes, as funções exibidas no aplicativo e uma breve apresentação de cada pessoa. |
 | **Créditos** | Professores, agradecimentos, referências externas e o PDF da documentação final do TCC. |
